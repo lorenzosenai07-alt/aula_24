@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fatorial com loop for</title>
+</head>
+<body>
+  <h1>Fatorial com loop for</h1>
+  <p>Abra o console do navegador (F12 → aba <strong>Console</strong>) para ver o resultado.</p>
+
+  <script>
+    // Recebe o número do usuário
+    const numero = parseInt(prompt("Digite um número para calcular o fatorial:"));
+
+    // Validação
+    if (isNaN(numero) || numero < 0) {
+      console.log("Por favor, digite um número inteiro igual ou maior que zero.");
+    } else {
+      let fatorial = 1;
+
+      // Multiplica de 2 até o número digitado
+      for (let i = 2; i <= numero; i++) {
+        fatorial *= i;
+      }
+
+      console.log(`Fatorial de ${numero}: ${fatorial}`);
+    }
+  </script>
+</body>
+</html>
